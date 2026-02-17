@@ -1,12 +1,6 @@
-# 📚 Library Management System (MERN Stack)
-
-![MERN Stack](https://img.shields.io/badge/MERN-Full%20Stack-blue)
-[![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen)](https://library-management-app-karan.vercel.app/)
 
 A complete Library Management System built with MongoDB, Express.js, React.js, and Node.js. Features role-based access control with three user types (Admin, Librarian, Student), book management with Cloudinary image uploads, issue/return tracking, and automated fine calculations.
 
-## 🌐 Live Demo
-Check out the live demo of the project:https://library-management-app-karan.vercel.app/
 
 **Test Credentials:**
 - Admin: admin@example.com / admin123
@@ -39,30 +33,7 @@ Check out the live demo of the project:https://library-management-app-karan.verc
 
 ## 🛠️ Technology Stack
 
-### **Frontend**
-![React](https://img.shields.io/badge/React-18.2-%2361DAFB?logo=react)
-![React Router](https://img.shields.io/badge/React_Router-v6.4-CA4245?logo=reactrouter)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-5.2-%237952B3?logo=bootstrap)
-![Axios](https://img.shields.io/badge/Axios-1.3-%23631d76?logo=axios)
-![Cloudinary](https://img.shields.io/badge/Cloudinary-1.32-%80B5FF?logo=cloudinary)
-![React Toastify](https://img.shields.io/badge/Toastify-9.1-%23E57470?logo=react)
 
-- **Core**: React.js (v18.2) with Functional Components & Hooks
-- **Routing**: React Router v6
-- **UI Framework**: React Bootstrap v5.2 + Custom CSS
-- **HTTP Client**: Axios for API communication
-- **Image Management**: Cloudinary React SDK
-- **Notifications**: React Toastify
-- **Icons**: React Icons library
-- **Form Handling**: React Hook Form
-- **State Management**: Context API
-
-### **Backend**
-![Node.js](https://img.shields.io/badge/Node.js-18.x-%23339933?logo=nodedotjs)
-![Express](https://img.shields.io/badge/Express-4.18-%23000000?logo=express)
-![MongoDB](https://img.shields.io/badge/MongoDB-6.0-%2347A248?logo=mongodb)
-![JWT](https://img.shields.io/badge/JWT-Auth-%23000000?logo=jsonwebtokens)
-![Nodemailer](https://img.shields.io/badge/Nodemailer-6.9-%23F7DF1E?logo=nodemailer)
 
 - **Runtime**: Node.js v18.x
 - **Framework**: Express.js v4.18
@@ -71,18 +42,9 @@ Check out the live demo of the project:https://library-management-app-karan.verc
 - **Email Service**: Nodemailer for OTP/password reset
 - **File Uploads**: Multer + Cloudinary Node SDK
 
-### **Development & Testing**
-![Thunder Client](https://img.shields.io/badge/Thunder_Client-1.12-%237A1FA2?logo=thunderclient)
-![Hopscotch](https://img.shields.io/badge/Hopscotch-Docs-%2334A853?logo=hopscotch)
 
-- **API Testing**: Thunder Client (VS Code extension)
-- **API Documentation**: Hopscotch
-- **Version Control**: Git + GitHub
 
-### **Deployment**
-![Render](https://img.shields.io/badge/Backend-Hosted_on_Render-%2300BFFF?logo=render)
-![Vercel](https://img.shields.io/badge/Frontend-Hosted_on_Vercel-%23000000?logo=vercel)
-![MongoDB Atlas](https://img.shields.io/badge/Database-MongoDB_Atlas-%2347A248?logo=mongodb)
+
 
 - **Frontend**: Vercel (Edge Network)
 - **Backend**: Render (Node.js Environment)
@@ -166,16 +128,7 @@ npm run dev
 ---
 
 
-## 📞 Contact
-Feel free to connect with me through the following platforms:
-
-[![LinkedIn](https://img.shields.io/badge/Karan_Mehta_-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mehtakaran18)
-[![GitHub](https://img.shields.io/badge/Karan_Mehta_-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/KaranMehta1806)
-[![Email](https://img.shields.io/badge/mehtakaran8872@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mehtakaran8872@gmail.com)
-
-
-
-
+MIDECODER👨‍💻👩‍💻
 
 
 
